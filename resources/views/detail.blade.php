@@ -109,7 +109,7 @@
     {{-- Mobile Menu End --}}
 
     {{-- Main --}}
-    <main class="mt-32 mb-100 px-18">
+    <main class="mt-32 mb-100 px-34">
         <div class="flex items-center space-x-2">
             <a href="/" class="font-poppins text-primary text-sm font-normal">Home</a>
             <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24">
@@ -134,8 +134,81 @@
                 </div>
             </div>
             <div class="flex flex-col">
-                <h3>Casual Denim Jacket</h3>
-                <p>Rp. 120.000</p>
+                <div>
+                    <h3 class="font-poppins text-primary text-2xl font-medium tracking-tight">Casual Denim Jacket</h3>
+                    <div class="mt-2 flex items-center space-x-3">
+                        <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp. 199.000</p>
+                        <span
+                            class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                            >-20%</span
+                        >
+                    </div>
+                    <p class="font-poppins text-primary mt-1 text-base font-medium">Rp. 159.000</p>
+                </div>
+                <div class="mt-6">
+                    <p class="font-poppins text-[13px] font-normal text-zinc-400">Select size</p>
+                    <div class="mt-2 flex space-x-3">
+                        <button
+                            class="font-primary text-primary hover:border-primary h-12 w-14 cursor-pointer place-items-center rounded-xl border border-zinc-300 bg-white text-sm font-medium duration-300"
+                        >
+                            S
+                        </button>
+                        <button
+                            type="button"
+                            aria-pressed="true"
+                            class="font-primary border-primary bg-primary ring-primary/20 hover:border-primary h-12 w-14 cursor-pointer place-items-center rounded-xl border-2 text-sm font-medium text-white ring-2 duration-300"
+                        >
+                            M
+                        </button>
+                        <button
+                            class="font-primary text-primary hover:border-primary h-12 w-14 cursor-pointer place-items-center rounded-xl border border-zinc-300 bg-white text-sm font-medium duration-300"
+                        >
+                            L
+                        </button>
+                        <button
+                            class="font-primary text-primary hover:border-primary h-12 w-14 cursor-pointer place-items-center rounded-xl border border-zinc-300 bg-white text-sm font-medium duration-300"
+                        >
+                            XL
+                        </button>
+                    </div>
+                </div>
+                <div class="mt-6 grid grid-cols-2 items-center gap-4 bg-amber-50">
+                    <div class="flex h-12 items-center rounded-xl border border-zinc-300 bg-white px-3">
+                        <label for="product-quantity" class="sr-only">Jumlah produk</label>
+                        <button
+                            type="button"
+                            aria-label="Kurangi jumlah"
+                            data-quantity-action="decrease"
+                            class="text-primary px-2 text-lg"
+                        >
+                            −
+                        </button>
+                        <input
+                            id="product-quantity"
+                            name="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            class="text-primary [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none w-12 appearance-none bg-transparent text-center text-sm font-medium outline-none"
+                        />
+                        <button
+                            type="button"
+                            aria-label="Tambah jumlah"
+                            data-quantity-action="increase"
+                            class="text-primary px-2 text-lg"
+                        >
+                            +
+                        </button>
+                    </div>
+                    <div>
+                        <button
+                            type="button"
+                            class="bg-primary font-poppins h-12 flex-1 rounded-xl px-6 text-sm font-medium text-white transition hover:opacity-90"
+                        >
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </main>
@@ -199,5 +272,16 @@
         </div>
     </footer>
     {{-- Footer End --}}
+    <script>
+        document.querySelectorAll('[data-quantity-action]').forEach((button) => {
+            button.addEventListener('click', () => {
+                const quantity = document.getElementById('product-quantity');
+                const currentValue = Number(quantity.value);
+
+                quantity.value =
+                    button.dataset.quantityAction === 'decrease' ? Math.max(0, currentValue - 1) : currentValue + 1;
+            });
+        });
+    </script>
 </body>
 </html>
