@@ -121,9 +121,9 @@
             </svg>
             <a href="" class="font-poppins text-primary text-sm font-normal">Casual Denim Jacket</a>
         </div>
-        <div class="mt-6 flex gap-8">
+        <div class="mt-6 flex gap-12">
             <div class="w-160">
-                <div class="bg-card h-140 rounded-3xl p-4">
+                <div class="bg-card h-140 rounded-2xl p-4">
                     <img src="/images/Casual Denim Jacket.webp" alt="" class="h-full w-full object-scale-down" />
                 </div>
                 <div class="mt-3 grid grid-cols-4 gap-x-4">
@@ -133,81 +133,122 @@
                     <div class="bg-card grid h-30 place-items-center rounded-2xl">Empat</div>
                 </div>
             </div>
-            <div class="flex flex-col">
-                <div>
-                    <h3 class="font-poppins text-primary text-2xl font-medium tracking-tight">Casual Denim Jacket</h3>
-                    <div class="mt-2 flex items-center space-x-3">
-                        <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp. 199.000</p>
+            <div class="flex flex-1 flex-col pt-4">
+                <div class="w-fit rounded-lg bg-gray-100 px-3 py-1.5">
+                    <p class="font-poppins text-primary text-xs font-semibold">New Arrival</p>
+                </div>
+                <div class="mt-4" id="info-product">
+                    <h3 class="font-poppins text-primary text-4xl font-semibold tracking-tight">Casual Denim Jacket</h3>
+                    <div class="mt-3 flex items-center">
+                        @for ($i = 0; $i < 5; $i++)
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="-ml-1.25">
+                                <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                            </svg>
+                        @endfor
+                        <p class="font-poppins ml-2 text-[13px] font-medium text-[#525252]">4.8 <span>(128 reviews)</span></p>
+                    </div>
+                    <div class="mt-4 flex items-center">
+                        <h3 class="font-poppins text-primary text-2xl font-semibold">Rp.159.000</h3>
+                        <h4 class="font-poppins ml-4 text-sm font-normal text-[#525252] line-through decoration-1">
+                            Rp.199.000
+                        </h4>
                         <span
-                            class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                            class="font-poppins ml-3 rounded-sm bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                             >-20%</span
                         >
                     </div>
-                    <p class="font-poppins text-primary mt-1 text-base font-medium">Rp. 159.000</p>
                 </div>
-                <div class="mt-6">
-                    <p class="font-poppins text-[13px] font-normal text-zinc-400">Select size</p>
-                    <div class="mt-2 flex space-x-3">
-                        <button
-                            class="font-primary text-primary hover:border-primary h-12 w-14 cursor-pointer place-items-center rounded-xl border border-zinc-300 bg-white text-sm font-medium duration-300"
-                        >
-                            S
-                        </button>
-                        <button
-                            type="button"
-                            aria-pressed="true"
-                            class="font-primary border-primary bg-primary ring-primary/20 hover:border-primary h-12 w-14 cursor-pointer place-items-center rounded-xl border-2 text-sm font-medium text-white ring-2 duration-300"
-                        >
-                            M
-                        </button>
-                        <button
-                            class="font-primary text-primary hover:border-primary h-12 w-14 cursor-pointer place-items-center rounded-xl border border-zinc-300 bg-white text-sm font-medium duration-300"
-                        >
-                            L
-                        </button>
-                        <button
-                            class="font-primary text-primary hover:border-primary h-12 w-14 cursor-pointer place-items-center rounded-xl border border-zinc-300 bg-white text-sm font-medium duration-300"
-                        >
-                            XL
-                        </button>
+                <div class="mt-3">
+                    <p class="font-poppins text-primary text-[15px] leading-6 font-normal">Black canvas work jacket featuring a faux leather collar lined with silver studs and gothic logo embroidery on the chest. Designed with heavy-duty cotton canvas fabric, an antique brass zipper front.</p>
+                </div>
+                <div class="mt-5 border-t border-zinc-300 pt-4" id="additional-info">
+                    <div class="space-y-4">
+                        <h5 class="font-poppins text-primary text-[13px] font-semibold">
+                            Color: <span class="ml-1 font-medium text-zinc-700">Charcoal Gray</span>
+                        </h5>
+                        <div class="flex space-x-4">
+                            <div class="h-8 w-8 rounded-full bg-orange-400 ring-2 ring-orange-400 ring-offset-2"></div>
+                            <div class="h-8 w-8 rounded-full bg-gray-400"></div>
+                            <div class="h-8 w-8 rounded-full bg-olive-400"></div>
+                            <div class="h-8 w-8 rounded-full bg-gray-900"></div>
+                        </div>
+                    </div>
+                    <div class="mt-6 space-y-3.5">
+                        <h5 class="font-poppins text-primary text-[13px] font-semibold">
+                            Size: <span class="text-primary ml-1 font-medium">M</span>
+                        </h5>
+                        <div class="flex space-x-3">
+                            <button
+                                class="font-poppins text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
+                            >
+                                S
+                            </button>
+                            <button
+                                class="font-poppins border-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border bg-black text-sm font-medium text-white"
+                            >
+                                M
+                            </button>
+                            <button
+                                class="font-poppins text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
+                            >
+                                L
+                            </button>
+                            <button
+                                class="font-poppins text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
+                            >
+                                XL
+                            </button>
+                            <button
+                                class="font-poppins text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
+                            >
+                                XXL
+                            </button>
+                        </div>
+                    </div>
+                    <div class="mt-5 space-y-3.5">
+                        <h5 class="font-poppins text-primary text-[13px] font-semibold">Quantity</h5>
+                        <div class="flex h-12 w-fit items-center rounded-xl border border-zinc-300 bg-white">
+                            <button
+                                type="button"
+                                data-quantity-action="decrease"
+                                aria-label="Kurangi quantity"
+                                class="font-poppins text-primary px-4"
+                            >
+                                -
+                            </button>
+                            <input
+                                type="number"
+                                id="product-quantity"
+                                name="quantity"
+                                min="0"
+                                step="1"
+                                value="0"
+                                class="font-poppins [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none text-primary w-12 appearance-none text-center text-sm font-medium outline-none"
+                            />
+                            <button
+                                type="button"
+                                data-quantity-action="increase"
+                                aria-label="Tambah quantity"
+                                class="font-poppins text-primary px-4"
+                            >
+                                +
+                            </button>
+                        </div>
                     </div>
                 </div>
-                <div class="mt-6 grid grid-cols-2 items-center gap-4 bg-amber-50">
-                    <div class="flex h-12 items-center rounded-xl border border-zinc-300 bg-white px-3">
-                        <label for="product-quantity" class="sr-only">Jumlah produk</label>
-                        <button
-                            type="button"
-                            aria-label="Kurangi jumlah"
-                            data-quantity-action="decrease"
-                            class="text-primary px-2 text-lg"
-                        >
-                            −
-                        </button>
-                        <input
-                            id="product-quantity"
-                            name="quantity"
-                            type="number"
-                            min="0"
-                            value="0"
-                            class="text-primary [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none w-12 appearance-none bg-transparent text-center text-sm font-medium outline-none"
-                        />
-                        <button
-                            type="button"
-                            aria-label="Tambah jumlah"
-                            data-quantity-action="increase"
-                            class="text-primary px-2 text-lg"
-                        >
-                            +
-                        </button>
-                    </div>
-                    <div>
-                        <button
-                            type="button"
-                            class="bg-primary font-poppins h-12 flex-1 rounded-xl px-6 text-sm font-medium text-white transition hover:opacity-90"
-                        >
-                            Add to Cart
-                        </button>
-                    </div>
+                <div class="mt-10 grid w-full grid-cols-2 items-center gap-4">
+                    <button
+                        type="button"
+                        class="font-poppins w-full rounded-full border-2 border-black bg-black py-3.5 text-sm font-medium text-white transition-colors duration-200 hover:border-black/90 hover:bg-black/90 hover:opacity-90"
+                    >
+                        BUY IT NOW
+                    </button>
+                    <button
+                        type="button"
+                        class="font-poppins w-full cursor-pointer rounded-full border-2 border-black bg-white py-3.5 text-sm font-medium text-black transition-colors duration-200 hover:bg-black hover:text-white hover:opacity-90"
+                    >
+                        ADD TO CORT
+                    </button>
                 </div>
             </div>
         </div>
@@ -273,13 +314,13 @@
     </footer>
     {{-- Footer End --}}
     <script>
+        const quantityInput = document.getElementById('product-quantity');
+
         document.querySelectorAll('[data-quantity-action]').forEach((button) => {
             button.addEventListener('click', () => {
-                const quantity = document.getElementById('product-quantity');
-                const currentValue = Number(quantity.value);
-
-                quantity.value =
-                    button.dataset.quantityAction === 'decrease' ? Math.max(0, currentValue - 1) : currentValue + 1;
+                const currentValue = Number.parseInt(quantityInput.value, 10) || 0;
+                const change = button.dataset.quantityAction === 'increase' ? 1 : -1;
+                quantityInput.value = Math.max(0, currentValue + change);
             });
         });
     </script>
