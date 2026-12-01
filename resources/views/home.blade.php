@@ -540,7 +540,7 @@
             >
                 Customer Reviews
             </h2>
-            <p class="font-primary text-start text-sm font-normal text-zinc-600 sm:w-140 sm:text-base md:leading-5.5 lg:w-100 lg:text-[15px] lg:leading-6">Our customer share their experiences with our clothing collection</p>
+            <p class="font-primary text-start text-sm font-normal text-zinc-600 sm:w-140 sm:text-base md:leading-5.5 lg:w-100 lg:text-[15px] lg:leading-6">Our customer share their experiences with our clothing collection.</p>
         </div>
         <section class="mt-6 px-4 sm:mt-9 md:px-34">
             <div class="grid grid-cols-1 gap-x-6 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -615,73 +615,77 @@
         {{-- Customer Review End --}}
 
         {{-- FAQ --}}
-        <div class="mt-25 justify-items-start px-4 sm:mt-40 sm:justify-items-center md:px-18">
+        <div class="mt-25 justify-items-start px-4 sm:mt-40 sm:justify-items-center md:px-34">
             <h2
-                class="font-primary text-primary mb-2 text-xl font-semibold sm:text-[28px] md:text-[32px] lg:mb-3 lg:text-4xl"
+                class="font-primary text-primary mb-2 text-xl font-semibold tracking-tight sm:text-[28px] md:text-[32px] lg:mb-2 lg:text-[32px]"
             >
                 Frequently Asked Questions
             </h2>
-            <p class="font-primary text-primary text-start text-sm font-normal sm:w-174 sm:text-center sm:text-base md:leading-6 lg:text-lg lg:leading-7">Find answer the most common questions about our products and services</p>
+            <p class="font-primary text-center text-sm font-normal text-zinc-600 sm:w-140 sm:text-base md:leading-5.5 lg:w-142 lg:text-[15px] lg:leading-6">Find answer the most common questions about our products and services.</p>
         </div>
-        <div class="mt-10 grid items-stretch gap-y-5 px-4 md:px-18 lg:justify-items-center">
+        <div class="mt-10 grid items-stretch gap-y-5 px-4 md:px-34 lg:justify-items-center">
             <details
                 class="group [&amp;_summary::-webkit-details-marker]:hidden rounded-xl bg-white px-7 py-5 shadow-[1px_2px_8px_0px_rgba(97,97,97,0.25)] lg:w-236"
             >
                 <summary class="flex items-center justify-between">
-                    <h5 class="font-primary text-primary text-base font-medium lg:text-lg">What sizes do you offer?</h5>
+                    <h5 class="font-primary text-primary text-base font-medium lg:text-base">
+                        What sizes do you offer?
+                    </h5>
                     <svg class="size-5 shrink-0 transition-transform duration-300 group-open:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                     </svg>
                 </summary>
-                <p class="font-primary text-primary mt-3 text-sm leading-7 font-light lg:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla semper eget velit ut cursus. Ut pulvinar, odio in porttitor iaculis, augue magna lacinia turpis, in porttitor justo eros sit amet lectus.</p>
+                <p class="font-primary text-primary mt-3 text-sm leading-6.5 font-light lg:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla semper eget velit ut cursus. Ut pulvinar, odio in porttitor iaculis, augue magna lacinia turpis, in porttitor justo eros sit amet lectus.</p>
             </details>
             <details
                 class="group [&amp;_summary::-webkit-details-marker]:hidden rounded-xl px-7 py-5 shadow-[1px_2px_8px_0px_rgba(97,97,97,0.25)] lg:w-236"
             >
                 <summary class="flex items-center justify-between">
-                    <h5 class="font-primary text-primary text-base font-medium lg:text-lg">
+                    <h5 class="font-primary text-primary text-base font-medium lg:text-base">
                         How long does shipping take?
                     </h5>
                     <svg class="size-5 shrink-0 transition-transform duration-300 group-open:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                     </svg>
                 </summary>
-                <p class="font-primary text-primary mt-3 text-sm leading-7 font-light lg:text-base">Shipping usually takes 3-7 business days depending on your location. Once your order has been shipped, you will receive a tracking number via email.</p>
+                <p class="font-primary text-primary mt-3 text-sm leading-6.5 font-light lg:text-base">Shipping usually takes 3-7 business days depending on your location. Once your order has been shipped, you will receive a tracking number via email.</p>
             </details>
             <details
                 class="group [&amp;_summary::-webkit-details-marker]:hidden rounded-xl bg-white px-7 py-5 shadow-[1px_2px_8px_0px_rgba(97,97,97,0.25)] lg:w-236"
             >
                 <summary class="flex items-center justify-between">
-                    <h5 class="font-primary text-primary text-base font-medium lg:text-lg">
+                    <h5 class="font-primary text-primary text-base font-medium lg:text-base">
                         Can I return or exchange an item?
                     </h5>
                     <svg class="size-5 shrink-0 transition-transform duration-300 group-open:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                     </svg>
                 </summary>
-                <p class="font-primary text-primary mt-3 text-sm leading-7 font-light lg:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla semper eget velit ut cursus. Ut pulvinar, odio in porttitor iaculis, augue magna lacinia turpis, in porttitor justo eros sit amet lectus.</p>
+                <p class="font-primary text-primary mt-3 text-sm leading-6.5 font-light lg:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla semper eget velit ut cursus. Ut pulvinar, odio in porttitor iaculis, augue magna lacinia turpis, in porttitor justo eros sit amet lectus.</p>
             </details>
             <details
                 class="group [&amp;_summary::-webkit-details-marker]:hidden rounded-xl bg-white px-7 py-5 shadow-[1px_2px_8px_0px_rgba(97,97,97,0.25)] lg:w-236"
             >
                 <summary class="flex items-center justify-between">
-                    <h5 class="font-primary text-primary text-base font-medium lg:text-lg">
+                    <h5 class="font-primary text-primary text-base font-medium lg:text-base">
                         What payment method do you accept?
                     </h5>
                     <svg class="size-5 shrink-0 transition-transform duration-300 group-open:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                     </svg>
                 </summary>
-                <p class="font-primary text-primary mt-3 text-sm leading-7 font-light lg:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla semper eget velit ut cursus. Ut pulvinar, odio in porttitor iaculis, augue magna lacinia turpis, in porttitor justo eros sit amet lectus.</p>
+                <p class="font-primary text-primary mt-3 text-sm leading-6.5 font-light lg:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla semper eget velit ut cursus. Ut pulvinar, odio in porttitor iaculis, augue magna lacinia turpis, in porttitor justo eros sit amet lectus.</p>
             </details>
             <details class="rounded-xl bg-white px-7 py-5 shadow-[1px_2px_8px_0px_rgba(97,97,97,0.25)] lg:w-236">
                 <summary class="flex items-center justify-between">
-                    <h5 class="font-primary text-primary text-base font-medium lg:text-lg">How do I track my order?</h5>
+                    <h5 class="font-primary text-primary text-base font-medium lg:text-base">
+                        How do I track my order?
+                    </h5>
                     <svg class="size-5 shrink-0 transition-transform duration-300 group-open:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                     </svg>
                 </summary>
-                <p class="font-primary text-primary mt-3 text-sm leading-7 font-light lg:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla semper eget velit ut cursus. Ut pulvinar, odio in porttitor iaculis, augue magna lacinia turpis, in porttitor justo eros sit amet lectus.</p>
+                <p class="font-primary text-primary mt-3 text-sm leading-6.5 font-light lg:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla semper eget velit ut cursus. Ut pulvinar, odio in porttitor iaculis, augue magna lacinia turpis, in porttitor justo eros sit amet lectus.</p>
             </details>
         </div>
         {{-- FAQ End --}}
