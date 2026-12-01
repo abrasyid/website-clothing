@@ -506,7 +506,7 @@
         {{-- Categories Product End --}}
 
         {{-- Promo Product --}}
-        <div class="mt-18 px-4 sm:mt-30 md:px-18">
+        <div class="mt-18 px-4 sm:mt-30 md:px-34">
             <div class="rounded-lg bg-[#CECBB8] px-6 py-4 sm:rounded-2xl sm:py-7 md:px-6 md:py-9 lg:px-12">
                 <div class="grid justify-items-start gap-y-3 sm:gap-y-6 md:gap-y-8">
                     <div class="grid w-48 gap-y-2 sm:w-76 sm:gap-y-3 md:w-89">
@@ -518,10 +518,10 @@
                                 Up to 50% Off
                             </h2>
                         </div>
-                        <p class="font-primary text-primary text-[8px] font-normal sm:text-sm md:text-base">Upgrade your everyday style with premium clothing at special discounted price</p>
+                        <p class="font-primary text-primary text-[8px] font-normal sm:text-sm md:text-[15px]">Upgrade your everyday style with premium clothing at special discounted price</p>
                     </div>
                     <button
-                        class="font-primary bg-primary cursor-pointer rounded-sm px-3 py-2 text-[8px] font-normal text-white sm:rounded-xl sm:px-5 sm:py-3 sm:text-sm md:px-6 md:text-base"
+                        class="font-primary bg-primary cursor-pointer rounded-sm px-3 py-2 text-[8px] font-normal text-white sm:rounded-[14px] sm:px-5 sm:py-3 sm:text-sm md:px-6 md:text-base"
                     >
                         Shop Now
                     </button>
