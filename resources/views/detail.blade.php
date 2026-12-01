@@ -262,10 +262,19 @@
                         </summary>
                         <p class="font-poppins mt-4 pr-8 text-[13px] leading-6 text-zinc-500">Black canvas work jacket featuring a faux leather collar lined with silver studs and gothic logo embroidery on the chest. Designed with heavy-duty cotton canvas fabric, an antique brass zipper front, side welt pockets, a clean plain back, and a relaxed boxy fit.</p>
                     </details>
+                    <details class="group border-b border-zinc-300 py-3">
+                        <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+                            <h3 class="font-poppins text-primary text-sm font-medium">Syarat dan Ketentuan</h3>
+                            <span class="font-poppins text-lg text-zinc-400 transition-transform group-open:rotate-45"
+                                >+</span
+                            >
+                        </summary>
+                        <p class="font-poppins mt-4 pr-8 text-[13px] leading-6 text-zinc-500">Batas waktu pengajuan komplain maksimal 7 hari kalender sejak paket diterima.</p>
+                    </details>
                 </div>
             </div>
         </div>
-        <div class="mt-28">
+        <div class="mt-24">
             <div class="flex justify-between">
                 <h4 class="font-poppins text-primary text-xl font-medium tracking-tight">You May Also Like</h4>
                 <button
