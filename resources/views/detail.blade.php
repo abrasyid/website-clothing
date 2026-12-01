@@ -135,7 +135,7 @@
             </div>
             <div class="flex flex-1 flex-col pt-4">
                 <div class="w-fit rounded-lg bg-gray-100 px-3 py-1.5">
-                    <p class="font-poppins text-primary text-xs font-semibold">New Arrival</p>
+                    <p class="font-poppins text-primary text-xs font-medium">New Arrival</p>
                 </div>
                 <div class="mt-4" id="info-product">
                     <h3 class="font-poppins text-primary text-4xl font-semibold tracking-tight">Casual Denim Jacket</h3>
@@ -236,20 +236,348 @@
                         </div>
                     </div>
                 </div>
-                <div class="mt-10 grid w-full grid-cols-2 items-center gap-4">
+                <div class="mt-10 grid w-full grid-cols-2 items-center gap-4" id="add-product">
                     <button
                         type="button"
-                        class="font-poppins w-full rounded-full border-2 border-black bg-black py-3.5 text-sm font-medium text-white transition-colors duration-200 hover:border-black/90 hover:bg-black/90 hover:opacity-90"
+                        class="font-poppins w-full cursor-pointer rounded-2xl border-2 border-black bg-black py-3.5 text-sm font-medium text-white transition-colors duration-200 hover:border-black/90 hover:bg-black/90 hover:opacity-90"
                     >
                         BUY IT NOW
                     </button>
                     <button
                         type="button"
-                        class="font-poppins w-full cursor-pointer rounded-full border-2 border-black bg-white py-3.5 text-sm font-medium text-black transition-colors duration-200 hover:bg-black hover:text-white hover:opacity-90"
+                        class="font-poppins w-full cursor-pointer rounded-2xl border-2 border-black bg-white py-3.5 text-sm font-medium text-black transition-colors duration-200 hover:bg-black hover:text-white hover:opacity-90"
                     >
                         ADD TO CORT
                     </button>
                 </div>
+            </div>
+        </div>
+        <div class="mt-28">
+            <div class="flex justify-between">
+                <h4 class="font-poppins text-primary text-xl font-semibold tracking-tight">You May Also Like</h4>
+                <button
+                    class="font-poppins text-primary group inline-flex cursor-pointer items-center gap-1 text-sm font-normal"
+                >
+                    View All<span class="transition-transform duration-500 group-hover:translate-x-1"
+                        ><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+                            <path
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M5 12h14m-6 6l6-6m-6-6l6 6"
+                            /></svg
+                    ></span>
+                </button>
+            </div>
+            <div class="mt-6 grid grid-cols-4 gap-x-6 gap-y-8">
+                <a href="/detail-product" class="block">
+                    <div class="grid content-start gap-y-5">
+                        <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
+                            <img
+                                src="/images/Classic Cotton T-Shirt.webp"
+                                alt="Product 1"
+                                class="h-60 w-56 object-scale-down md:h-72"
+                            />
+                            <div class="absolute flex w-full justify-end self-start pt-3 pr-3">
+                                <div class="border-primary grid h-6 w-6 place-items-center rounded-4xl border">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                                        <path fill="#F43434" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="none" d="M7.75 3.5C5.127 3.5 3 5.76 3 8.547C3 14.125 12 20.5 12 20.5s9-6.375 9-11.953C21 5.094 18.873 3.5 16.25 3.5c-1.86 0-3.47 1.136-4.25 2.79c-.78-1.654-2.39-2.79-4.25-2.79" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid gap-y-2">
+                            <div class="grid gap-y-1">
+                                <h5 class="font-poppins text-primary text-base font-medium">Classic Cotton T'shirt</h5>
+                                <div class="flex items-center gap-x-1">
+                                    <div class="flex items-center gap-x-0.5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                            <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                                        </svg>
+                                        <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                    </div>
+                                    <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                                <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
+                                <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                                <span
+                                    class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                    >-20%</span
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="/detail-product" class="grid content-start gap-y-5">
+                    <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
+                        <img
+                            src="/images/Minimalis T-Shirt.webp"
+                            alt="Product 1"
+                            class="h-60 w-56 object-scale-down md:h-72"
+                        />
+                        <div class="absolute flex w-full justify-end self-start pt-3 pr-3">
+                            <div class="border-primary grid h-6 w-6 place-items-center rounded-4xl border">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M7.75 3.5C5.127 3.5 3 5.76 3 8.547C3 14.125 12 20.5 12 20.5s9-6.375 9-11.953C21 5.094 18.873 3.5 16.25 3.5c-1.86 0-3.47 1.136-4.25 2.79c-.78-1.654-2.39-2.79-4.25-2.79" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-y-2">
+                        <div class="grid gap-y-1">
+                            <h5 class="font-poppins text-primary text-base font-medium">Minimalis T-Shirt</h5>
+                            <div class="flex items-center gap-x-1">
+                                <div class="flex items-center gap-x-0.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                                    </svg>
+                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                </div>
+                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <span
+                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                >-20%</span
+                            >
+                        </div>
+                    </div>
+                </a>
+                <a href="/detail-product" class="grid content-start gap-y-5">
+                    <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
+                        <img
+                            src="/images/Urban Street T-Shirt.webp"
+                            alt="Product 1"
+                            class="h-60 w-56 object-scale-down md:h-72"
+                        />
+                        <div class="absolute flex w-full justify-end self-start pt-3 pr-3">
+                            <div class="border-primary grid h-6 w-6 place-items-center rounded-4xl border">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M7.75 3.5C5.127 3.5 3 5.76 3 8.547C3 14.125 12 20.5 12 20.5s9-6.375 9-11.953C21 5.094 18.873 3.5 16.25 3.5c-1.86 0-3.47 1.136-4.25 2.79c-.78-1.654-2.39-2.79-4.25-2.79" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-y-2">
+                        <div class="grid gap-y-1">
+                            <h5 class="font-poppins text-primary text-base font-medium">Urban Street T-Shirt</h5>
+                            <div class="flex items-center gap-x-1">
+                                <div class="flex items-center gap-x-0.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                                    </svg>
+                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                </div>
+                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <span
+                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                >-20%</span
+                            >
+                        </div>
+                    </div>
+                </a>
+                <a href="/detail-product" class="grid content-start gap-y-5">
+                    <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
+                        <img
+                            src="/images/Modern Bomber Jacket.webp"
+                            alt="Product 1"
+                            class="h-60 w-56 object-scale-down md:h-72"
+                        />
+                        <div class="absolute flex w-full justify-end self-start pt-3 pr-3">
+                            <div class="border-primary grid h-6 w-6 place-items-center rounded-4xl border">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M7.75 3.5C5.127 3.5 3 5.76 3 8.547C3 14.125 12 20.5 12 20.5s9-6.375 9-11.953C21 5.094 18.873 3.5 16.25 3.5c-1.86 0-3.47 1.136-4.25 2.79c-.78-1.654-2.39-2.79-4.25-2.79" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-y-2">
+                        <div class="grid gap-y-1">
+                            <h5 class="font-poppins text-primary text-base font-medium">Modern Bomber Jacket</h5>
+                            <div class="flex items-center gap-x-1">
+                                <div class="flex items-center gap-x-0.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                                    </svg>
+                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                </div>
+                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <span
+                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                >-20%</span
+                            >
+                        </div>
+                    </div>
+                </a>
+                <a href="/detail-product" class="grid content-start gap-y-5">
+                    <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
+                        <img
+                            src="/images/Casual Denim Jacket.webp"
+                            alt="Product 1"
+                            class="h-60 w-56 object-scale-down md:h-72"
+                        />
+                        <div class="absolute flex w-full justify-end self-start pt-3 pr-3">
+                            <div class="border-primary grid h-6 w-6 place-items-center rounded-4xl border">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M7.75 3.5C5.127 3.5 3 5.76 3 8.547C3 14.125 12 20.5 12 20.5s9-6.375 9-11.953C21 5.094 18.873 3.5 16.25 3.5c-1.86 0-3.47 1.136-4.25 2.79c-.78-1.654-2.39-2.79-4.25-2.79" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-y-2">
+                        <div class="grid gap-y-1">
+                            <h5 class="font-poppins text-primary text-base font-medium">Casual Denim Jacket</h5>
+                            <div class="flex items-center gap-x-1">
+                                <div class="flex items-center gap-x-0.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                                    </svg>
+                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                </div>
+                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <span
+                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                >-20%</span
+                            >
+                        </div>
+                    </div>
+                </a>
+                <a href="/detail-product" class="grid content-start gap-y-5">
+                    <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
+                        <img
+                            src="/images/Slim Fit Blue Jeans.webp"
+                            alt="Product 1"
+                            class="h-60 w-56 object-scale-down md:h-72"
+                        />
+                        <div class="absolute flex w-full justify-end self-start pt-3 pr-3">
+                            <div class="border-primary grid h-6 w-6 place-items-center rounded-4xl border">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M7.75 3.5C5.127 3.5 3 5.76 3 8.547C3 14.125 12 20.5 12 20.5s9-6.375 9-11.953C21 5.094 18.873 3.5 16.25 3.5c-1.86 0-3.47 1.136-4.25 2.79c-.78-1.654-2.39-2.79-4.25-2.79" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-y-2">
+                        <div class="grid gap-y-1">
+                            <h5 class="font-poppins text-primary text-base font-medium">Slim Fit Blue Jeans</h5>
+                            <div class="flex items-center gap-x-1">
+                                <div class="flex items-center gap-x-0.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                                    </svg>
+                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                </div>
+                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <span
+                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                >-20%</span
+                            >
+                        </div>
+                    </div>
+                </a>
+                <a href="/detail-product" class="grid content-start gap-y-5">
+                    <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
+                        <img
+                            src="/images/Vintage Denim Jeans.webp"
+                            alt="Product 1"
+                            class="h-60 w-56 object-scale-down md:h-72"
+                        />
+                        <div class="absolute flex w-full justify-end self-start pt-3 pr-3">
+                            <div class="border-primary grid h-6 w-6 place-items-center rounded-4xl border">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M7.75 3.5C5.127 3.5 3 5.76 3 8.547C3 14.125 12 20.5 12 20.5s9-6.375 9-11.953C21 5.094 18.873 3.5 16.25 3.5c-1.86 0-3.47 1.136-4.25 2.79c-.78-1.654-2.39-2.79-4.25-2.79" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-y-2">
+                        <div class="grid gap-y-1">
+                            <h5 class="font-poppins text-primary text-base font-medium">Vintage Denim Jeans</h5>
+                            <div class="flex items-center gap-x-1">
+                                <div class="flex items-center gap-x-0.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                                    </svg>
+                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                </div>
+                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <span
+                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                >-20%</span
+                            >
+                        </div>
+                    </div>
+                </a>
+                <a href="/detail-product" class="grid content-start gap-y-5">
+                    <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
+                        <img
+                            src="/images/Classic Baseball Cap.webp"
+                            alt="Product 1"
+                            class="h-60 w-56 object-scale-down md:h-72"
+                        />
+                        <div class="absolute flex w-full justify-end self-start pt-3 pr-3">
+                            <div class="border-primary grid h-6 w-6 place-items-center rounded-4xl border">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+                                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M7.75 3.5C5.127 3.5 3 5.76 3 8.547C3 14.125 12 20.5 12 20.5s9-6.375 9-11.953C21 5.094 18.873 3.5 16.25 3.5c-1.86 0-3.47 1.136-4.25 2.79c-.78-1.654-2.39-2.79-4.25-2.79" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-y-2">
+                        <div class="grid gap-y-1">
+                            <h5 class="font-poppins text-primary text-base font-medium">Classic Baseball Cap</h5>
+                            <div class="flex items-center gap-x-1">
+                                <div class="flex items-center gap-x-0.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
+                                    </svg>
+                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                </div>
+                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <span
+                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                >-20%</span
+                            >
+                        </div>
+                    </div>
+                </a>
             </div>
         </div>
     </main>
