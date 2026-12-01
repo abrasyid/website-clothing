@@ -534,17 +534,17 @@
         {{-- Promo Product End --}}
 
         {{-- Customer Review --}}
-        <div class="mt-20 px-4 sm:mt-30 md:px-18">
+        <div class="mt-20 px-4 sm:mt-34 md:px-34">
             <h2
-                class="font-primary text-primary mb-2 text-xl font-semibold sm:text-[28px] md:text-[32px] lg:mb-3 lg:text-4xl"
+                class="font-primary text-primary mb-2 text-xl font-semibold tracking-tight sm:text-[28px] md:text-[32px] lg:mb-2 lg:text-[32px]"
             >
                 Customer Reviews
             </h2>
-            <p class="font-primary text-primary w-90 text-sm font-normal sm:w-108 sm:text-base md:leading-6 lg:text-lg lg:leading-7">Our customer share their experiences with our clothing collection</p>
+            <p class="font-primary text-start text-sm font-normal text-zinc-600 sm:w-140 sm:text-base md:leading-5.5 lg:w-100 lg:text-[15px] lg:leading-6">Our customer share their experiences with our clothing collection</p>
         </div>
-        <section class="mt-9 px-4 sm:mt-11 md:px-18">
+        <section class="mt-6 px-4 sm:mt-9 md:px-34">
             <div class="grid grid-cols-1 gap-x-6 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
-                <div class="rounded-[20px] border border-[#D9D9D9] px-6 py-6 md:px-8 md:py-8">
+                <div class="rounded-[18px] border border-[#D9D9D9] px-6 py-6 md:px-8 md:py-8">
                     <div class="grid gap-y-4 md:gap-y-6">
                         <div class="grid gap-y-2 md:gap-y-3">
                             <p class="font-primary text-primary text-sm leading-6 font-normal sm:text-base sm:leading-7">I absolutely love the quality of the clothes. The fabric feels comfortable and the design looks exactly like the pictures.</p>
@@ -566,7 +566,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="rounded-[20px] border border-[#D9D9D9] px-6 py-6 md:px-8 md:py-8">
+                <div class="rounded-[18px] border border-[#D9D9D9] px-6 py-6 md:px-8 md:py-8">
                     <div class="grid gap-y-4 md:gap-y-6">
                         <div class="grid gap-y-2 md:gap-y-3">
                             <p class="font-primary text-primary text-sm leading-6 font-normal sm:text-base sm:leading-7">I absolutely love the quality of the clothes. The fabric feels comfortable and the design looks exactly like the pictures.</p>
@@ -588,7 +588,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="rounded-[20px] border border-[#D9D9D9] px-6 py-6 md:px-8 md:py-8">
+                <div class="rounded-[18px] border border-[#D9D9D9] px-6 py-6 md:px-8 md:py-8">
                     <div class="grid gap-y-4 md:gap-y-6">
                         <div class="grid gap-y-2 md:gap-y-3">
                             <p class="font-primary text-primary text-sm leading-6 font-normal sm:text-base sm:leading-7">I absolutely love the quality of the clothes. The fabric feels comfortable and the design looks exactly like the pictures.</p>
