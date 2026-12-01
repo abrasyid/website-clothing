@@ -10,39 +10,39 @@
 <body>
     {{-- Navbar --}}
     <header
-        class="fixed top-0 z-50 flex w-full items-center justify-between bg-black px-4 py-5 transition-all duration-700 md:grid md:grid-cols-3 md:px-18"
+        class="fixed top-0 z-50 flex w-full items-center justify-between bg-white px-4 py-5 transition-all duration-700 md:grid md:grid-cols-3 md:px-24"
         id="navbar"
     >
         <div class="order-2 md:order-1" role="logo">
-            <a href="/" class="font-primary text-2xl font-bold tracking-tight text-white sm:text-3xl">ADKARA</a>
+            <a href="/" class="font-primary text-primary text-2xl font-bold tracking-tight sm:text-3xl">ADKARA</a>
         </div>
         <nav class="hidden md:order-2 md:block md:justify-self-center">
             <ul class="flex md:space-x-8 lg:space-x-10">
                 <li>
                     <a
                         href=""
-                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary text-primary font-normal hover:underline hover:underline-offset-1 md:text-[15px]"
                         >Men</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary text-primary font-normal hover:underline hover:underline-offset-1 md:text-[15px]"
                         >Woman</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary text-primary font-normal hover:underline hover:underline-offset-1 md:text-[15px]"
                         >Kids</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary text-primary font-normal hover:underline hover:underline-offset-1 md:text-[15px]"
                         >Accessories</a
                     >
                 </li>
@@ -50,18 +50,18 @@
         </nav>
         <div class="order-3 flex space-x-6 md:justify-self-end" role="icon">
             <a href="" aria-label="search">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-                    <path fill="#FFFFFF" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5A6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5S14 7.01 14 9.5S11.99 14 9.5 14" />
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="text-primary">
+                    <path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5A6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5S14 7.01 14 9.5S11.99 14 9.5 14" />
                 </svg>
             </a>
             <a href="" aria-label="shopping-cart">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-                    <path fill="#FFFFFF" d="M15.55 13c.75 0 1.41-.41 1.75-1.03l3.58-6.49A.996.996 0 0 0 20.01 4H5.21l-.94-2H1v2h2l3.6 7.59l-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7l1.1-2zM6.16 6h12.15l-2.76 5H8.53zM7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2s-.9-2-2-2m10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2s2-.9 2-2s-.9-2-2-2" />
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="text-primary">
+                    <path fill="currentColor" d="M15.55 13c.75 0 1.41-.41 1.75-1.03l3.58-6.49A.996.996 0 0 0 20.01 4H5.21l-.94-2H1v2h2l3.6 7.59l-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7l1.1-2zM6.16 6h12.15l-2.76 5H8.53zM7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2s-.9-2-2-2m10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2s2-.9 2-2s-.9-2-2-2" />
                 </svg>
             </a>
             <a href="" aria-label="login-user">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-                    <path fill="#FFFFFF" d="M12 6c1.1 0 2 .9 2 2s-.9 2-2 2s-2-.9-2-2s.9-2 2-2m0 10c2.7 0 5.8 1.29 6 2H6c.23-.72 3.31-2 6-2m0-12C9.79 4 8 5.79 8 8s1.79 4 4 4s4-1.79 4-4s-1.79-4-4-4m0 10c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4" />
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="text-primary">
+                    <path fill="currentColor" d="M12 6c1.1 0 2 .9 2 2s-.9 2-2 2s-2-.9-2-2s.9-2 2-2m0 10c2.7 0 5.8 1.29 6 2H6c.23-.72 3.31-2 6-2m0-12C9.79 4 8 5.79 8 8s1.79 4 4 4s4-1.79 4-4s-1.79-4-4-4m0 10c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4" />
                 </svg>
             </a>
         </div>
