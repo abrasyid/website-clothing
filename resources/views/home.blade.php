@@ -112,19 +112,20 @@
     <main>
         {{-- Hero Bannner --}}
         <section
-            class="relative flex h-176 w-full items-center justify-center bg-linear-to-r from-[#1C1818] from-0% via-[#3C3B3B] via-65% to-[#4E4E4E] to-100% px-4 sm:h-160"
+            class="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-linear-to-r from-[#1C1818] from-0% via-[#3C3B3B] via-65% to-[#4E4E4E] to-100% px-4"
         >
-            <div class="absolute flex h-full items-end">
-                <img src="/images/hero-banner.webp" alt="Hero Banner" class="w-94 sm:w-84 lg:w-88" />
+            <div class="absolute inset-x-0 bottom-0 flex h-full items-end justify-center">
+                <img src="/images/hero-banner.webp" alt="Hero Banner" class="w-80 sm:w-84 lg:w-88" />
             </div>
-            <div class="absolute grid w-90 justify-items-center gap-y-6 sm:w-140 md:w-160">
+            <div class="relative z-10 grid w-full max-w-4xl justify-items-center gap-y-6 px-2 sm:gap-y-8">
                 <h1
-                    class="font-primary flow-root text-center text-4xl leading-12 font-normal tracking-normal text-white sm:text-[44px] sm:leading-14 md:text-5xl md:leading-16 lg:text-[52px]"
+                    class="font-primary max-w-4xl text-center text-3xl leading-tight font-medium tracking-tight text-balance text-white sm:text-4xl md:text-5xl lg:text-6xl"
                 >
                     TIMELESS FASHION FOR EVERY MOMENT
                 </h1>
                 <button
-                    class="bg-primary font-primary cursor-pointer rounded-lg bg-linear-to-r from-[#181818] from-0% to-[#2F2F2F] to-100% px-6 py-3 text-sm font-normal text-white shadow-[-4px_4px_16px_0px_rgba(155,155,155,1)]"
+                    type="button"
+                    class="font-primary relative z-20 cursor-pointer rounded-xl bg-black px-8 py-3.5 text-sm font-medium text-white shadow-[-4px_4px_16px_0px_rgba(155,155,155,1)] transition duration-200 hover:-translate-y-0.5 hover:bg-zinc-900 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white active:translate-y-0 active:shadow-sm sm:text-base"
                 >
                     Shop Now
                 </button>
@@ -133,13 +134,13 @@
         {{-- Hero Banner End --}}
 
         {{-- Categories Product --}}
-        <div class="mt-20 justify-items-start px-4 sm:mt-25 sm:justify-items-center md:px-18">
+        <div class="mt-40 justify-items-start px-4 sm:mt-25 md:px-18">
             <h2
-                class="font-primary text-primary mb-2 text-xl font-semibold sm:text-[28px] md:text-[32px] lg:mb-3 lg:text-4xl"
+                class="font-primary text-primary mb-2 text-xl font-semibold sm:text-[28px] md:text-[32px] lg:mb-2.5 lg:text-3xl"
             >
                 Explore Our Categories
             </h2>
-            <p class="font-primary text-primary text-start text-sm font-normal sm:w-140 sm:text-center sm:text-base md:leading-6 lg:w-162 lg:text-lg lg:leading-7">Choose from a variety of categories and discover outfits that match your style and daily activities</p>
+            <p class="font-primary text-start text-sm font-normal text-zinc-600 sm:w-140 sm:text-base md:leading-5.5 lg:w-120 lg:text-sm lg:leading-6">Choose from a variety of categories and discover outfits that match your style and daily activities.</p>
         </div>
         <section class="mt-14 px-4 sm:mt-18 md:px-18">
             <ul class="flex flex-wrap gap-x-2 gap-y-2">
