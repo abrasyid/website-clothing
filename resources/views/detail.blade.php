@@ -14,35 +14,35 @@
         id="navbar"
     >
         <div class="order-2 md:order-1" role="logo">
-            <a href="/" class="font-poppins text-2xl font-bold tracking-tight text-white sm:text-3xl">ADKARA</a>
+            <a href="/" class="font-primary text-2xl font-bold tracking-tight text-white sm:text-3xl">ADKARA</a>
         </div>
         <nav class="hidden md:order-2 md:block md:justify-self-center">
             <ul class="flex md:space-x-8 lg:space-x-10">
                 <li>
                     <a
                         href=""
-                        class="font-poppins font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
                         >Men</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-poppins font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
                         >Woman</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-poppins font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
                         >Kids</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-poppins font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
                         >Accessories</a
                     >
                 </li>
@@ -83,24 +83,24 @@
             <li>
                 <a
                     href="#"
-                    class="font-poppins text-primary block rounded-t-lg px-4 py-2 text-sm font-medium hover:bg-gray-100"
+                    class="font-primary text-primary block rounded-t-lg px-4 py-2 text-sm font-medium hover:bg-gray-100"
                     >Men</a
                 >
             </li>
             <li>
-                <a href="#" class="font-poppins text-primary block px-4 py-2 text-sm font-medium hover:bg-gray-100"
+                <a href="#" class="font-primary text-primary block px-4 py-2 text-sm font-medium hover:bg-gray-100"
                     >Woman</a
                 >
             </li>
             <li>
-                <a href="#" class="font-poppins text-primary block px-4 py-2 text-sm font-medium hover:bg-gray-100"
+                <a href="#" class="font-primary text-primary block px-4 py-2 text-sm font-medium hover:bg-gray-100"
                     >Kids</a
                 >
             </li>
             <li>
                 <a
                     href="#"
-                    class="font-poppins text-primary block rounded-b-lg px-4 py-2 text-sm font-medium hover:bg-gray-100"
+                    class="font-primary text-primary block rounded-b-lg px-4 py-2 text-sm font-medium hover:bg-gray-100"
                     >Accessories</a
                 >
             </li>
@@ -111,15 +111,15 @@
     {{-- Main --}}
     <main class="mt-32 mb-100 px-34">
         <div class="flex items-center space-x-2">
-            <a href="/" class="font-poppins text-primary text-sm font-normal">Home</a>
+            <a href="/" class="font-primary text-primary text-sm font-normal">Home</a>
             <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24">
                 <path fill="currentColor" d="M7.38 21.01c.49.49 1.28.49 1.77 0l8.31-8.31a.996.996 0 0 0 0-1.41L9.15 2.98c-.49-.49-1.28-.49-1.77 0s-.49 1.28 0 1.77L14.62 12l-7.25 7.25c-.48.48-.48 1.28.01 1.76" />
             </svg>
-            <a href="" class="font-poppins text-primary text-sm font-normal">Outerwear</a>
+            <a href="" class="font-primary text-primary text-sm font-normal">Outerwear</a>
             <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24">
                 <path fill="currentColor" d="M7.38 21.01c.49.49 1.28.49 1.77 0l8.31-8.31a.996.996 0 0 0 0-1.41L9.15 2.98c-.49-.49-1.28-.49-1.77 0s-.49 1.28 0 1.77L14.62 12l-7.25 7.25c-.48.48-.48 1.28.01 1.76" />
             </svg>
-            <a href="" class="font-poppins text-primary text-sm font-normal">Casual Denim Jacket</a>
+            <a href="" class="font-primary text-primary text-sm font-normal">Casual Denim Jacket</a>
         </div>
         <div class="mt-6 flex gap-12">
             <div class="w-160">
@@ -135,35 +135,35 @@
             </div>
             <div class="flex flex-1 flex-col pt-4">
                 <div class="w-fit rounded-lg bg-gray-100 px-3 py-1.5">
-                    <p class="font-poppins text-primary text-xs font-medium">New Arrival</p>
+                    <p class="font-primary text-primary text-xs font-medium">New Arrival</p>
                 </div>
                 <div class="mt-4" id="info-product">
-                    <h3 class="font-poppins text-primary text-4xl font-semibold tracking-tight">Casual Denim Jacket</h3>
+                    <h3 class="font-primary text-primary text-4xl font-semibold tracking-tight">Casual Denim Jacket</h3>
                     <div class="mt-3 flex items-center">
                         @for ($i = 0; $i < 5; $i++)
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="-ml-1.25">
                                 <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                             </svg>
                         @endfor
-                        <p class="font-poppins ml-2 text-[13px] font-medium text-[#525252]">4.8 <span>(128 reviews)</span></p>
+                        <p class="font-primary ml-2 text-[13px] font-medium text-[#525252]">4.8 <span>(128 reviews)</span></p>
                     </div>
                     <div class="mt-4 flex items-center">
-                        <h3 class="font-poppins text-primary text-2xl font-semibold">Rp.159.000</h3>
-                        <h4 class="font-poppins ml-4 text-sm font-normal text-[#525252] line-through decoration-1">
+                        <h3 class="font-primary text-primary text-2xl font-semibold">Rp.159.000</h3>
+                        <h4 class="font-primary ml-4 text-sm font-normal text-[#525252] line-through decoration-1">
                             Rp.199.000
                         </h4>
                         <span
-                            class="font-poppins ml-3 rounded-sm bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                            class="font-primary ml-3 rounded-sm bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                             >-20%</span
                         >
                     </div>
                 </div>
                 <div class="mt-3">
-                    <p class="font-poppins text-primary text-[15px] leading-6 font-normal">Black canvas work jacket featuring a faux leather collar lined with silver studs and gothic logo embroidery on the chest. Designed with heavy-duty cotton canvas fabric, an antique brass zipper front.</p>
+                    <p class="font-primary text-primary text-[15px] leading-6 font-normal">Black canvas work jacket featuring a faux leather collar lined with silver studs and gothic logo embroidery on the chest. Designed with heavy-duty cotton canvas fabric, an antique brass zipper front.</p>
                 </div>
                 <div class="mt-5 border-t border-zinc-300 pt-4" id="additional-info">
                     <div class="space-y-4">
-                        <h5 class="font-poppins text-primary text-[13px] font-semibold">
+                        <h5 class="font-primary text-primary text-[13px] font-semibold">
                             Color: <span class="ml-1 font-medium text-zinc-700">Charcoal Gray</span>
                         </h5>
                         <div class="flex space-x-4">
@@ -176,45 +176,45 @@
                         </div>
                     </div>
                     <div class="mt-6 space-y-3.5">
-                        <h5 class="font-poppins text-primary text-[13px] font-semibold">
+                        <h5 class="font-primary text-primary text-[13px] font-semibold">
                             Size: <span class="text-primary ml-1 font-medium">M</span>
                         </h5>
                         <div class="flex space-x-3">
                             <button
-                                class="font-poppins text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
+                                class="font-primary text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
                             >
                                 S
                             </button>
                             <button
-                                class="font-poppins border-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border bg-black text-sm font-medium text-white"
+                                class="font-primary border-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border bg-black text-sm font-medium text-white"
                             >
                                 M
                             </button>
                             <button
-                                class="font-poppins text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
+                                class="font-primary text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
                             >
                                 L
                             </button>
                             <button
-                                class="font-poppins text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
+                                class="font-primary text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
                             >
                                 XL
                             </button>
                             <button
-                                class="font-poppins text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
+                                class="font-primary text-primary h-9 w-13 cursor-pointer place-items-center rounded-lg border border-zinc-300 bg-white text-sm font-medium"
                             >
                                 XXL
                             </button>
                         </div>
                     </div>
                     <div class="mt-5 space-y-3.5">
-                        <h5 class="font-poppins text-primary text-[13px] font-semibold">Quantity</h5>
+                        <h5 class="font-primary text-primary text-[13px] font-semibold">Quantity</h5>
                         <div class="flex h-12 w-fit items-center rounded-xl border border-zinc-300 bg-white">
                             <button
                                 type="button"
                                 data-quantity-action="decrease"
                                 aria-label="Kurangi quantity"
-                                class="font-poppins text-primary px-4"
+                                class="font-primary text-primary px-4"
                             >
                                 -
                             </button>
@@ -225,13 +225,13 @@
                                 min="0"
                                 step="1"
                                 value="0"
-                                class="font-poppins [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none text-primary w-12 appearance-none text-center text-sm font-medium outline-none"
+                                class="font-primary [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none text-primary w-12 appearance-none text-center text-sm font-medium outline-none"
                             />
                             <button
                                 type="button"
                                 data-quantity-action="increase"
                                 aria-label="Tambah quantity"
-                                class="font-poppins text-primary px-4"
+                                class="font-primary text-primary px-4"
                             >
                                 +
                             </button>
@@ -241,13 +241,13 @@
                 <div class="mt-10 grid w-full grid-cols-2 items-center gap-4" id="add-product">
                     <button
                         type="button"
-                        class="font-poppins w-full cursor-pointer rounded-2xl border-2 border-black bg-black py-3.5 text-sm font-medium text-white transition-colors duration-200 hover:border-black/90 hover:bg-black/90 hover:opacity-90"
+                        class="font-primary w-full cursor-pointer rounded-2xl border-2 border-black bg-black py-3.5 text-sm font-medium text-white transition-colors duration-200 hover:border-black/90 hover:bg-black/90 hover:opacity-90"
                     >
                         BUY IT NOW
                     </button>
                     <button
                         type="button"
-                        class="font-poppins w-full cursor-pointer rounded-2xl border-2 border-black bg-white py-3.5 text-sm font-medium text-black transition-colors duration-200 hover:bg-black hover:text-white hover:opacity-90"
+                        class="font-primary w-full cursor-pointer rounded-2xl border-2 border-black bg-white py-3.5 text-sm font-medium text-black transition-colors duration-200 hover:bg-black hover:text-white hover:opacity-90"
                     >
                         ADD TO CORT
                     </button>
@@ -255,30 +255,30 @@
                 <div class="mt-10 border-t border-zinc-300">
                     <details class="group border-b border-zinc-300 py-3">
                         <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
-                            <h3 class="font-poppins text-primary text-sm font-medium">Details Product</h3>
-                            <span class="font-poppins text-lg text-zinc-400 transition-transform group-open:rotate-45"
+                            <h3 class="font-primary text-primary text-sm font-medium">Details Product</h3>
+                            <span class="font-primary text-lg text-zinc-400 transition-transform group-open:rotate-45"
                                 >+</span
                             >
                         </summary>
-                        <p class="font-poppins mt-4 pr-8 text-[13px] leading-6 text-zinc-500">Black canvas work jacket featuring a faux leather collar lined with silver studs and gothic logo embroidery on the chest. Designed with heavy-duty cotton canvas fabric, an antique brass zipper front, side welt pockets, a clean plain back, and a relaxed boxy fit.</p>
+                        <p class="font-primary mt-4 pr-8 text-[13px] leading-6 text-zinc-500">Black canvas work jacket featuring a faux leather collar lined with silver studs and gothic logo embroidery on the chest. Designed with heavy-duty cotton canvas fabric, an antique brass zipper front, side welt pockets, a clean plain back, and a relaxed boxy fit.</p>
                     </details>
                     <details class="group border-b border-zinc-300 py-3">
                         <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
-                            <h3 class="font-poppins text-primary text-sm font-medium">Syarat dan Ketentuan</h3>
-                            <span class="font-poppins text-lg text-zinc-400 transition-transform group-open:rotate-45"
+                            <h3 class="font-primary text-primary text-sm font-medium">Syarat dan Ketentuan</h3>
+                            <span class="font-primary text-lg text-zinc-400 transition-transform group-open:rotate-45"
                                 >+</span
                             >
                         </summary>
-                        <p class="font-poppins mt-4 pr-8 text-[13px] leading-6 text-zinc-500">Batas waktu pengajuan komplain maksimal 7 hari kalender sejak paket diterima.</p>
+                        <p class="font-primary mt-4 pr-8 text-[13px] leading-6 text-zinc-500">Batas waktu pengajuan komplain maksimal 7 hari kalender sejak paket diterima.</p>
                     </details>
                 </div>
             </div>
         </div>
         <div class="mt-24">
             <div class="flex justify-between">
-                <h4 class="font-poppins text-primary text-xl font-medium tracking-tight">You May Also Like</h4>
+                <h4 class="font-primary text-primary text-xl font-medium tracking-tight">You May Also Like</h4>
                 <button
-                    class="font-poppins text-primary group inline-flex cursor-pointer items-center gap-1 text-sm font-normal"
+                    class="font-primary text-primary group inline-flex cursor-pointer items-center gap-1 text-sm font-normal"
                 >
                     View All<span class="transition-transform duration-500 group-hover:translate-x-1"
                         ><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
@@ -312,22 +312,22 @@
                         </div>
                         <div class="grid gap-y-2">
                             <div class="grid gap-y-1">
-                                <h5 class="font-poppins text-primary text-base font-medium">Classic Cotton T'shirt</h5>
+                                <h5 class="font-primary text-primary text-base font-medium">Classic Cotton T'shirt</h5>
                                 <div class="flex items-center gap-x-1">
                                     <div class="flex items-center gap-x-0.5">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                                             <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                                         </svg>
-                                        <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                        <span class="font-primary text-primary text-sm font-normal">4.9</span>
                                     </div>
-                                    <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                    <span class="font-primary text-primary text-sm font-normal">(120)</span>
                                 </div>
                             </div>
                             <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                                <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
-                                <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                                <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                                <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                                 <span
-                                    class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                    class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                                     >-20%</span
                                 >
                             </div>
@@ -351,22 +351,22 @@
                     </div>
                     <div class="grid gap-y-2">
                         <div class="grid gap-y-1">
-                            <h5 class="font-poppins text-primary text-base font-medium">Minimalis T-Shirt</h5>
+                            <h5 class="font-primary text-primary text-base font-medium">Minimalis T-Shirt</h5>
                             <div class="flex items-center gap-x-1">
                                 <div class="flex items-center gap-x-0.5">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                                         <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                                     </svg>
-                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                    <span class="font-primary text-primary text-sm font-normal">4.9</span>
                                 </div>
-                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                <span class="font-primary text-primary text-sm font-normal">(120)</span>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
-                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                             <span
-                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                                 >-20%</span
                             >
                         </div>
@@ -389,22 +389,22 @@
                     </div>
                     <div class="grid gap-y-2">
                         <div class="grid gap-y-1">
-                            <h5 class="font-poppins text-primary text-base font-medium">Urban Street T-Shirt</h5>
+                            <h5 class="font-primary text-primary text-base font-medium">Urban Street T-Shirt</h5>
                             <div class="flex items-center gap-x-1">
                                 <div class="flex items-center gap-x-0.5">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                                         <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                                     </svg>
-                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                    <span class="font-primary text-primary text-sm font-normal">4.9</span>
                                 </div>
-                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                <span class="font-primary text-primary text-sm font-normal">(120)</span>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
-                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                             <span
-                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                                 >-20%</span
                             >
                         </div>
@@ -427,22 +427,22 @@
                     </div>
                     <div class="grid gap-y-2">
                         <div class="grid gap-y-1">
-                            <h5 class="font-poppins text-primary text-base font-medium">Modern Bomber Jacket</h5>
+                            <h5 class="font-primary text-primary text-base font-medium">Modern Bomber Jacket</h5>
                             <div class="flex items-center gap-x-1">
                                 <div class="flex items-center gap-x-0.5">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                                         <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                                     </svg>
-                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                    <span class="font-primary text-primary text-sm font-normal">4.9</span>
                                 </div>
-                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                <span class="font-primary text-primary text-sm font-normal">(120)</span>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
-                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                             <span
-                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                                 >-20%</span
                             >
                         </div>
@@ -465,22 +465,22 @@
                     </div>
                     <div class="grid gap-y-2">
                         <div class="grid gap-y-1">
-                            <h5 class="font-poppins text-primary text-base font-medium">Casual Denim Jacket</h5>
+                            <h5 class="font-primary text-primary text-base font-medium">Casual Denim Jacket</h5>
                             <div class="flex items-center gap-x-1">
                                 <div class="flex items-center gap-x-0.5">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                                         <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                                     </svg>
-                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                    <span class="font-primary text-primary text-sm font-normal">4.9</span>
                                 </div>
-                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                <span class="font-primary text-primary text-sm font-normal">(120)</span>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
-                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                             <span
-                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                                 >-20%</span
                             >
                         </div>
@@ -503,22 +503,22 @@
                     </div>
                     <div class="grid gap-y-2">
                         <div class="grid gap-y-1">
-                            <h5 class="font-poppins text-primary text-base font-medium">Slim Fit Blue Jeans</h5>
+                            <h5 class="font-primary text-primary text-base font-medium">Slim Fit Blue Jeans</h5>
                             <div class="flex items-center gap-x-1">
                                 <div class="flex items-center gap-x-0.5">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                                         <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                                     </svg>
-                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                    <span class="font-primary text-primary text-sm font-normal">4.9</span>
                                 </div>
-                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                <span class="font-primary text-primary text-sm font-normal">(120)</span>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
-                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                             <span
-                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                                 >-20%</span
                             >
                         </div>
@@ -541,22 +541,22 @@
                     </div>
                     <div class="grid gap-y-2">
                         <div class="grid gap-y-1">
-                            <h5 class="font-poppins text-primary text-base font-medium">Vintage Denim Jeans</h5>
+                            <h5 class="font-primary text-primary text-base font-medium">Vintage Denim Jeans</h5>
                             <div class="flex items-center gap-x-1">
                                 <div class="flex items-center gap-x-0.5">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                                         <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                                     </svg>
-                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                    <span class="font-primary text-primary text-sm font-normal">4.9</span>
                                 </div>
-                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                <span class="font-primary text-primary text-sm font-normal">(120)</span>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
-                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                             <span
-                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                                 >-20%</span
                             >
                         </div>
@@ -579,22 +579,22 @@
                     </div>
                     <div class="grid gap-y-2">
                         <div class="grid gap-y-1">
-                            <h5 class="font-poppins text-primary text-base font-medium">Classic Baseball Cap</h5>
+                            <h5 class="font-primary text-primary text-base font-medium">Classic Baseball Cap</h5>
                             <div class="flex items-center gap-x-1">
                                 <div class="flex items-center gap-x-0.5">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                                         <path fill="#FFC107" d="m12 16.102l-3.63 2.192q-.16.079-.297.064q-.136-.016-.265-.094q-.13-.08-.196-.226t-.012-.319l.966-4.11l-3.195-2.77q-.135-.11-.178-.263t.019-.293t.165-.23q.104-.087.28-.118l4.216-.368l1.644-3.892q.068-.165.196-.238T12 5.364t.288.073t.195.238l1.644 3.892l4.215.368q.177.03.281.119q.104.088.166.229q.061.14.018.293t-.178.263l-3.195 2.77l.966 4.11q.056.171-.011.318t-.197.226q-.128.08-.265.095q-.136.015-.296-.064z" />
                                     </svg>
-                                    <span class="font-poppins text-primary text-sm font-normal">4.9</span>
+                                    <span class="font-primary text-primary text-sm font-normal">4.9</span>
                                 </div>
-                                <span class="font-poppins text-primary text-sm font-normal">(120)</span>
+                                <span class="font-primary text-primary text-sm font-normal">(120)</span>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <p class="font-poppins text-primary text-base font-medium">Rp159.000</p>
-                            <p class="font-poppins text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
+                            <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                             <span
-                                class="font-poppins rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
+                                class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
                                 >-20%</span
                             >
                         </div>
@@ -609,34 +609,34 @@
     <footer class="bg-footer mt-25 md:mt-40">
         <div class="flex flex-wrap gap-y-8 px-4 pt-15 md:px-18 lg:justify-between">
             <div class="grid gap-y-3">
-                <h2 class="font-poppins text-4xl font-bold text-white">ADKARA</h2>
-                <p class="font-poppins text-secondary text-base leading-7 font-normal lg:w-97">Our mission is to make fashion accessible, stylish, and comfortable for everyone. We focus on delivering high-quality clothing that helps people express their unique style every day.</p>
+                <h2 class="font-primary text-4xl font-bold text-white">ADKARA</h2>
+                <p class="font-primary text-secondary text-base leading-7 font-normal lg:w-97">Our mission is to make fashion accessible, stylish, and comfortable for everyone. We focus on delivering high-quality clothing that helps people express their unique style every day.</p>
             </div>
             <div class="flex flex-wrap items-start gap-x-20 gap-y-8 md:gap-x-24 lg:gap-x-12">
                 <div class="grid gap-y-3">
-                    <h6 class="font-poppins text-base font-semibold text-white">Menu</h6>
+                    <h6 class="font-primary text-base font-semibold text-white">Menu</h6>
                     <div class="grid gap-y-2">
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Men</a>
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Woman</a>
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Kids</a>
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Accessories</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Men</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Woman</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Kids</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Accessories</a>
                     </div>
                 </div>
                 <div class="grid gap-y-3">
-                    <h6 class="font-poppins text-base font-semibold text-white">Product</h6>
+                    <h6 class="font-primary text-base font-semibold text-white">Product</h6>
                     <div class="grid gap-y-2">
-                        <a href="" class="font-poppins text-secondary text-base font-normal">T'shirts</a>
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Shirts</a>
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Outerwear</a>
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Jeans</a>
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Trousers</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">T'shirts</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Shirts</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Outerwear</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Jeans</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Trousers</a>
                     </div>
                 </div>
                 <div class="grid gap-y-3">
-                    <h6 class="font-poppins text-base font-semibold text-white">About</h6>
+                    <h6 class="font-primary text-base font-semibold text-white">About</h6>
                     <div class="grid gap-y-2">
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Terms & conditions</a>
-                        <a href="" class="font-poppins text-secondary text-base font-normal">Privacy policy</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Terms & conditions</a>
+                        <a href="" class="font-primary text-secondary text-base font-normal">Privacy policy</a>
                     </div>
                 </div>
             </div>
@@ -659,7 +659,7 @@
             </svg>
         </div>
         <div class="items-center border-t border-white px-4 py-9 md:px-18">
-            <p class="font-poppins text-sm font-normal text-white md:text-base">Copyright © Clothing brand. All rights reserved.</p>
+            <p class="font-primary text-sm font-normal text-white md:text-base">Copyright © Clothing brand. All rights reserved.</p>
         </div>
     </footer>
     {{-- Footer End --}}
