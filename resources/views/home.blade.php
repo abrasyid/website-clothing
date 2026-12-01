@@ -14,35 +14,35 @@
         id="navbar"
     >
         <div class="order-2 md:order-1" role="logo">
-            <a href="" class="font-primary text-2xl font-bold tracking-tight text-white sm:text-3xl">ADKARA</a>
+            <a href="" class="font-primary text-2xl font-bold text-white sm:text-3xl">ADKARA</a>
         </div>
         <nav class="hidden md:order-2 md:block md:justify-self-center">
             <ul class="flex md:space-x-8 lg:space-x-10">
                 <li>
                     <a
                         href=""
-                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px]"
                         >Men</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px]"
                         >Woman</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px]"
                         >Kids</a
                     >
                 </li>
                 <li>
                     <a
                         href=""
-                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px] lg:text-base"
+                        class="font-primary font-normal text-white hover:underline hover:underline-offset-1 md:text-[15px]"
                         >Accessories</a
                     >
                 </li>
