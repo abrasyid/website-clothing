@@ -134,61 +134,61 @@
         {{-- Hero Banner End --}}
 
         {{-- Categories Product --}}
-        <div class="mt-40 justify-items-start px-4 sm:mt-25 md:px-18">
+        <div class="mt-40 justify-items-start px-4 sm:mt-25 md:px-34">
             <h2
-                class="font-primary text-primary mb-2 text-xl font-semibold sm:text-[28px] md:text-[32px] lg:mb-2.5 lg:text-3xl"
+                class="font-primary text-primary mb-2 text-xl font-semibold tracking-tight sm:text-[28px] md:text-[32px] lg:mb-2 lg:text-[32px]"
             >
                 Explore Our Categories
             </h2>
-            <p class="font-primary text-start text-sm font-normal text-zinc-600 sm:w-140 sm:text-base md:leading-5.5 lg:w-120 lg:text-sm lg:leading-6">Choose from a variety of categories and discover outfits that match your style and daily activities.</p>
+            <p class="font-primary text-start text-sm font-normal text-zinc-600 sm:w-140 sm:text-base md:leading-5.5 lg:w-120 lg:text-[15px] lg:leading-6">Choose from a variety of categories and discover outfits that match your style and daily activities.</p>
         </div>
-        <section class="mt-14 px-4 sm:mt-18 md:px-18">
-            <ul class="flex flex-wrap gap-x-2 gap-y-2">
+        <section class="mt-14 px-4 sm:mt-14 md:px-34">
+            <ul class="flex flex-wrap gap-x-2.5 gap-y-2">
                 <li>
                     <button
-                        class="font-primary bg-primary cursor-pointer rounded-4xl px-3 py-2 text-xs font-light text-white sm:px-4 sm:text-sm md:px-6 md:py-2 md:text-base"
+                        class="font-primary bg-primary cursor-pointer rounded-4xl px-3 py-2 text-xs font-light text-white sm:px-4 sm:text-sm md:px-5.5 md:py-2.5 md:text-[15px]"
                     >
                         What's New
                     </button>
                 </li>
                 <li>
                     <button
-                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-6 md:py-2 md:text-base"
+                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-5.5 md:py-2.5 md:text-[15px]"
                     >
                         T'shirts
                     </button>
                 </li>
                 <li>
                     <button
-                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-6 md:py-2 md:text-base"
+                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-5.5 md:py-2.5 md:text-[15px]"
                     >
                         Shirts
                     </button>
                 </li>
                 <li>
                     <button
-                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-6 md:py-2 md:text-base"
+                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-5.5 md:py-2.5 md:text-[15px]"
                     >
                         Outerwear
                     </button>
                 </li>
                 <li>
                     <button
-                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-6 md:py-2 md:text-base"
+                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-5.5 md:py-2.5 md:text-[15px]"
                     >
                         Trousers
                     </button>
                 </li>
                 <li>
                     <button
-                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-6 md:py-2 md:text-base"
+                        class="font-primary text-primary cursor-pointer rounded-4xl bg-[#E7E7E7] px-3 py-2 text-xs font-light sm:px-4 sm:text-sm md:px-5.5 md:py-2.5 md:text-[15px]"
                     >
                         Chinos
                     </button>
                 </li>
             </ul>
         </section>
-        <section class="mx-auto mt-8 grid grid-cols-2 gap-x-4 gap-y-6 px-4 md:grid-cols-3 md:px-18 lg:grid-cols-4">
+        <section class="mx-auto mt-8 grid grid-cols-2 gap-x-6 gap-y-8 px-4 md:grid-cols-3 md:px-34 lg:grid-cols-4">
             <a href="/detail-product" class="block">
                 <div class="grid content-start gap-y-5">
                     <div class="bg-card relative flex h-68 w-full items-center justify-center rounded-2xl md:h-85">
