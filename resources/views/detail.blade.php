@@ -127,10 +127,34 @@
                     <img src="/images/Casual Denim Jacket.webp" alt="" class="h-full w-full object-scale-down" />
                 </div>
                 <div class="mt-3 grid grid-cols-4 gap-x-4">
-                    <div class="bg-card grid h-30 place-items-center rounded-2xl">Satu</div>
-                    <div class="bg-card grid h-30 place-items-center rounded-2xl">Dua</div>
-                    <div class="bg-card grid h-30 place-items-center rounded-2xl">Tiga</div>
-                    <div class="bg-card grid h-30 place-items-center rounded-2xl">Empat</div>
+                    <div class="bg-card grid h-30 place-items-center rounded-2xl">
+                        <img
+                            src="/images/detail-product-1.webp"
+                            alt=""
+                            class="h-30 w-full rounded-2xl object-scale-down"
+                        />
+                    </div>
+                    <div class="bg-card grid h-30 place-items-center rounded-2xl">
+                        <img
+                            src="/images/detail-product-3.webp"
+                            alt=""
+                            class="h-30 w-full rounded-2xl object-scale-down"
+                        />
+                    </div>
+                    <div class="bg-card grid h-30 place-items-center rounded-2xl">
+                        <img
+                            src="/images/detail-product-4.webp"
+                            alt=""
+                            class="h-30 w-full rounded-2xl object-scale-down"
+                        />
+                    </div>
+                    <div class="bg-card grid h-30 place-items-center rounded-2xl">
+                        <img
+                            src="/images/detail-product-2.webp"
+                            alt=""
+                            class="h-30 w-full rounded-2xl object-scale-down"
+                        />
+                    </div>
                 </div>
             </div>
             <div class="flex flex-1 flex-col pt-4">
