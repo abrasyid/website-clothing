@@ -8,3 +8,6 @@ Route::get('/', function () {
 Route::get('/detail-product', function () {
     return view('detail');
 });
+Route::get('/cart-product', function () {
+    return view('cart');
+});
