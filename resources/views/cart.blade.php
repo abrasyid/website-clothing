@@ -100,7 +100,7 @@
                     <div class="flex w-full justify-between">
                         <div class="mt-4">
                             <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">
-                                KIXY Mono Florist
+                                Casual Denim Jacket
                             </h3>
                             <div class="mt-1.5 flex space-x-4">
                                 <div class="flex space-x-1">
@@ -215,7 +215,7 @@
                             </div>
                         </div>
                         <div class="mt-4">
-                            <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">Rp.159.000</h3>
+                            <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">Rp 159.000</h3>
                             <div class="mt-1.5 ml-auto flex w-fit items-center">
                                 <button
                                     type="button"
@@ -248,12 +248,12 @@
                 </div>
                 <div class="flex space-x-4 border-b border-neutral-200 py-5">
                     <div class="bg-card grid h-26 w-30 place-items-center rounded-xl">
-                        <img src="/images/Casual Denim Jacket.webp" alt="" class="h-20 w-full object-scale-down" />
+                        <img src="/images/Classic Cotton T-Shirt.webp" alt="" class="h-20 w-full object-scale-down" />
                     </div>
                     <div class="flex w-full justify-between">
                         <div class="mt-4">
                             <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">
-                                KIXY Mono Florist
+                                Classic Cotton T-shirt
                             </h3>
                             <div class="mt-1.5 flex space-x-4">
                                 <div class="flex space-x-1">
@@ -368,7 +368,7 @@
                             </div>
                         </div>
                         <div class="mt-4">
-                            <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">Rp.159.000</h3>
+                            <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">Rp 159.000</h3>
                             <div class="mt-1.5 ml-auto flex w-fit items-center">
                                 <button
                                     type="button"
@@ -401,12 +401,12 @@
                 </div>
                 <div class="flex space-x-4 border-b border-neutral-200 py-5">
                     <div class="bg-card grid h-26 w-30 place-items-center rounded-xl">
-                        <img src="/images/Casual Denim Jacket.webp" alt="" class="h-20 w-full object-scale-down" />
+                        <img src="/images/Minimalis T-Shirt.webp" alt="" class="h-20 w-full object-scale-down" />
                     </div>
                     <div class="flex w-full justify-between">
                         <div class="mt-4">
                             <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">
-                                KIXY Mono Florist
+                                Minimalis T-shirt
                             </h3>
                             <div class="mt-1.5 flex space-x-4">
                                 <div class="flex space-x-1">
@@ -521,7 +521,7 @@
                             </div>
                         </div>
                         <div class="mt-4">
-                            <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">Rp.159.000</h3>
+                            <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">Rp 159.000</h3>
                             <div class="mt-1.5 ml-auto flex w-fit items-center">
                                 <button
                                     type="button"
@@ -554,12 +554,12 @@
                 </div>
                 <div class="flex space-x-4 border-b border-neutral-200 py-5">
                     <div class="bg-card grid h-26 w-30 place-items-center rounded-xl">
-                        <img src="/images/Casual Denim Jacket.webp" alt="" class="h-20 w-full object-scale-down" />
+                        <img src="/images/Slim Fit Blue Jeans.webp" alt="" class="h-20 w-full object-scale-down" />
                     </div>
                     <div class="flex w-full justify-between">
                         <div class="mt-4">
                             <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">
-                                KIXY Mono Florist
+                                Slim Fit Blue Jeans
                             </h3>
                             <div class="mt-1.5 flex space-x-4">
                                 <div class="flex space-x-1">
@@ -674,7 +674,7 @@
                             </div>
                         </div>
                         <div class="mt-4">
-                            <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">Rp.159.000</h3>
+                            <h3 class="font-primary text-primary text-lg font-semibold tracking-tight">Rp 159.000</h3>
                             <div class="mt-1.5 ml-auto flex w-fit items-center">
                                 <button
                                     type="button"
