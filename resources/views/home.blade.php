@@ -219,7 +219,7 @@
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                            <p class="font-primary text-primary text-base font-medium">Rp 159.000</p>
                             <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                             <span
                                 class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
@@ -258,7 +258,7 @@
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                        <p class="font-primary text-primary text-base font-medium">Rp 159.000</p>
                         <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                         <span
                             class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
@@ -296,7 +296,7 @@
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                        <p class="font-primary text-primary text-base font-medium">Rp 159.000</p>
                         <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                         <span
                             class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
@@ -334,7 +334,7 @@
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                        <p class="font-primary text-primary text-base font-medium">Rp 159.000</p>
                         <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                         <span
                             class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
@@ -372,7 +372,7 @@
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                        <p class="font-primary text-primary text-base font-medium">Rp 159.000</p>
                         <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                         <span
                             class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
@@ -410,7 +410,7 @@
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                        <p class="font-primary text-primary text-base font-medium">Rp 159.000</p>
                         <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                         <span
                             class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
@@ -448,7 +448,7 @@
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                        <p class="font-primary text-primary text-base font-medium">Rp 159.000</p>
                         <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                         <span
                             class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
@@ -486,7 +486,7 @@
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <p class="font-primary text-primary text-base font-medium">Rp159.000</p>
+                        <p class="font-primary text-primary text-base font-medium">Rp 159.000</p>
                         <p class="font-primary text-sm font-normal text-[#9A9A9A] line-through decoration-1">Rp199.000</p>
                         <span
                             class="font-primary rounded-4xl bg-[#FFE6E6] px-2 py-0.5 text-[10px] font-normal text-[#C82424]"
