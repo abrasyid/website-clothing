@@ -749,7 +749,11 @@
                         <div
                             class="flex items-center justify-between rounded-full border border-neutral-200 bg-white py-1.5 pr-1.5 pl-5"
                         >
-                            <p class="font-primary text-base font-normal tracking-tight text-zinc-600">Enter promo code</p>
+                            <input
+                                type="text"
+                                placeholder="Enter promo code"
+                                class="font-primary border-0 bg-transparent text-base font-normal tracking-tight text-zinc-600 outline-none placeholder:text-zinc-600"
+                            />
                             <button
                                 class="font-primary bg-primary rounded-full px-4 py-2 text-base font-normal text-white"
                             >
