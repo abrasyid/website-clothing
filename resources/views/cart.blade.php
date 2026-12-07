@@ -706,8 +706,58 @@
                     </div>
                 </div>
             </div>
-            <div class="mr-auto pt-10">
+            <div class="min-w-0 flex-1 pt-10">
                 <h3 class="font-primary text-primary text-xl font-semibold tracking-tight">SUMMARY</h3>
+                <div class="mt-5 rounded-2xl border border-neutral-200">
+                    <div class="border-b border-dashed border-neutral-200 px-3.5 py-3">
+                        <div class="space-y-1.5">
+                            <div class="flex justify-between">
+                                <p class="font-primary text-sm font-normal tracking-tight text-zinc-600">Total items</p>
+                                <p class="font-primary text-primary text-sm font-medium tracking-tight">2 Items</p>
+                            </div>
+                            <div class="flex justify-between">
+                                <p class="font-primary text-sm font-normal tracking-tight text-zinc-600">Sub total</p>
+                                <p class="font-primary text-primary text-sm font-medium tracking-tight">Rp 459.000</p>
+                            </div>
+                            <div class="flex justify-between">
+                                <p class="font-primary text-sm font-normal tracking-tight text-zinc-600">Est. Delivery</p>
+                                <p class="font-primary text-primary text-sm font-medium tracking-tight">Rp 55.000</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-b border-dashed border-neutral-200 px-3.5 py-3">
+                        <div class="space-y-1.5">
+                            <div class="flex justify-between">
+                                <p class="font-primary text-sm font-normal tracking-tight text-zinc-600">Taxes</p>
+                                <p class="font-primary text-sm font-medium tracking-tight text-red-600">Rp 55.000</p>
+                            </div>
+                            <div class="flex justify-between">
+                                <p class="font-primary text-sm font-normal tracking-tight text-zinc-600">Discount</p>
+                                <p class="font-primary text-sm font-medium tracking-tight text-green-600">Rp 0</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-3.5 py-3">
+                        <div class="flex justify-between">
+                            <h4 class="font-primary text-base font-medium tracking-tight text-zinc-600">
+                                Final Payment
+                            </h4>
+                            <p class="font-primary text-primary text-base font-medium tracking-tight">Rp 569.000</p>
+                        </div>
+                    </div>
+                    <div class="rounded-b-2xl border-t border-neutral-200 bg-neutral-50 px-3.5 py-3">
+                        <div
+                            class="flex items-center justify-between rounded-full border border-neutral-200 bg-white py-1.5 pr-1.5 pl-5"
+                        >
+                            <p class="font-primary text-base font-normal tracking-tight text-zinc-600">Enter promo code</p>
+                            <button
+                                class="font-primary bg-primary rounded-full px-4 py-2 text-base font-normal text-white"
+                            >
+                                APPLY
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </main>
