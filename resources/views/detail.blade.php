@@ -265,7 +265,7 @@
                 <div class="mt-10 grid w-full grid-cols-2 items-center gap-4" id="add-product">
                     <button
                         type="button"
-                        class="font-primary w-full cursor-pointer rounded-2xl border-2 border-black bg-black py-3.5 text-sm font-medium text-white transition-colors duration-200 hover:border-black/90 hover:bg-black/90 hover:opacity-90"
+                        class="font-primary w-full cursor-pointer rounded-2xl border-2 border-black bg-black py-3.5 text-sm font-medium text-white transition-colors duration-200 hover:border-black/85 hover:bg-black/85"
                     >
                         BUY IT NOW
                     </button>

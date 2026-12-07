@@ -758,6 +758,18 @@
                         </div>
                     </div>
                 </div>
+                <div class="mt-6 flex flex-col gap-3">
+                    <button
+                        class="font-primary bg-primary w-full cursor-pointer rounded-[14px] py-3 text-base font-normal text-white transition-colors duration-200 hover:border-black/85 hover:bg-black/85"
+                    >
+                        Checkout
+                    </button>
+                    <button
+                        class="font-primary text-primary w-full cursor-pointer rounded-[14px] border border-neutral-200 bg-neutral-50 py-3 text-base font-normal transition-colors duration-200 hover:border-neutral-300 hover:bg-neutral-100"
+                    >
+                        Member Checkout
+                    </button>
+                </div>
             </div>
         </div>
     </main>
