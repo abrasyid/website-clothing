@@ -10,7 +10,7 @@
 <body>
     {{-- Navbar --}}
     <header
-        class="fixed top-0 z-50 flex w-full items-center justify-between bg-white px-4 py-5 transition-all duration-700 md:grid md:grid-cols-3 md:px-24"
+        class="fixed top-0 z-50 flex w-full items-center justify-between border-b border-neutral-200 bg-white px-4 py-5 transition-all duration-700 md:grid md:grid-cols-3 md:px-24"
         id="navbar"
     >
         <div class="order-2 md:order-1" role="logo">
@@ -54,7 +54,7 @@
                     <path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5A6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5S14 7.01 14 9.5S11.99 14 9.5 14" />
                 </svg>
             </a>
-            <a href="/cart-product" aria-label="shopping-cart">
+            <a href="" aria-label="shopping-cart">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="text-primary">
                     <path fill="currentColor" d="M15.55 13c.75 0 1.41-.41 1.75-1.03l3.58-6.49A.996.996 0 0 0 20.01 4H5.21l-.94-2H1v2h2l3.6 7.59l-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7l1.1-2zM6.16 6h12.15l-2.76 5H8.53zM7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2s-.9-2-2-2m10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2s2-.9 2-2s-.9-2-2-2" />
                 </svg>
@@ -109,19 +109,19 @@
     {{-- Mobile Menu End --}}
 
     {{-- Main --}}
-    <main class="mt-32 px-34">
-        <div class="flex items-center space-x-2">
-            <a href="/" class="font-primary text-primary text-sm font-normal">Home</a>
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24">
+    <main class="mt-21">
+        <div class="flex items-center space-x-2 border-b border-neutral-200 px-34 py-6">
+            <a href="/" class="font-primary text-sm font-normal tracking-tight text-zinc-500">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" class="text-zinc-500">
                 <path fill="currentColor" d="M7.38 21.01c.49.49 1.28.49 1.77 0l8.31-8.31a.996.996 0 0 0 0-1.41L9.15 2.98c-.49-.49-1.28-.49-1.77 0s-.49 1.28 0 1.77L14.62 12l-7.25 7.25c-.48.48-.48 1.28.01 1.76" />
             </svg>
-            <a href="" class="font-primary text-primary text-sm font-normal">Outerwear</a>
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24">
+            <a href="" class="font-primary text-sm font-normal tracking-tight text-zinc-500">Outerwear</a>
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" class="text-zinc-500">
                 <path fill="currentColor" d="M7.38 21.01c.49.49 1.28.49 1.77 0l8.31-8.31a.996.996 0 0 0 0-1.41L9.15 2.98c-.49-.49-1.28-.49-1.77 0s-.49 1.28 0 1.77L14.62 12l-7.25 7.25c-.48.48-.48 1.28.01 1.76" />
             </svg>
-            <a href="" class="font-primary text-primary text-sm font-normal">Casual Denim Jacket</a>
+            <a href="" class="font-primary text-primary text-sm font-normal tracking-tight">Casual Denim Jacket</a>
         </div>
-        <div class="mt-6 flex gap-12">
+        <div class="mt-6 flex gap-12 px-34">
             <div class="w-160">
                 <div class="bg-card h-140 rounded-2xl p-4">
                     <img src="/images/Casual Denim Jacket.webp" alt="" class="h-full w-full object-scale-down" />
@@ -298,7 +298,7 @@
                 </div>
             </div>
         </div>
-        <div class="mt-24">
+        <div class="mt-24 px-34">
             <div class="flex justify-between">
                 <h4 class="font-primary text-primary text-xl font-medium tracking-tight">You May Also Like</h4>
                 <button
